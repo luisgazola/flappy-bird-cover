@@ -1,6 +1,6 @@
 # Passagem de trabalho — Flappy Bird Cover
 
-**Atualizado em:** 27/11/2026 · **Branch de referência:** `main` (`22e34cd`)
+**Atualizado em:** 08/12/2026 · **Branch de referência:** `main` (`22e34cd`)
 
 ## Onde o projeto está
 
@@ -8,7 +8,7 @@
 
 ## Trabalho em curso
 
-- Branch `docs/governanca-completa`: README bilíngue, licença MIT do código e documentos de governança. Aguarda revisão e merge.
+- Branch `docs/padronizar-readme`: README (pt-BR e en-US) reescrito no esqueleto padrão de todos os repositórios de luisgazola (Começando, Pré-requisitos, Instalação, Testes, Implantação, Construído com, Colaborando, Versão, Autores, Licença). Somente documentação; aguarda revisão e merge.
 
 ## Próximos passos
 
